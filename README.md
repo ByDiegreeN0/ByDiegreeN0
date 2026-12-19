@@ -1,28 +1,19 @@
-# 💻 Tech Stack:
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+# Hola, soy Diego García 👋
 
-### Hi there 👋
+Desarrollador Full Stack en Medellín, Colombia, con unos 3 años de experiencia (2 en Ditech Group y 1 como freelance). Busco trabajo 100 % remoto.
 
-🚀 Web Application Developer | HTML | CSS | JavaScript | PHP | MySQL | Laravel 🚀
+## En qué trabajo
+- **Backend:** Python (Django, Flask), .NET / C#, Node.js, PHP (Laravel), APIs REST
+- **Frontend:** Angular, React, React Native, JavaScript / TypeScript, HTML y CSS
+- **Datos y herramientas:** PostgreSQL, MySQL, SQL Server, Docker, Git
+- **Integraciones y e-commerce:** NetSuite, Shopify, automatización de procesos
 
-Hello! I'm Diego Garcia, a passionate web application developer with a solid experience in key technologies for crafting innovative digital solutions. My focus revolves around delivering exceptional user experiences and building robust, scalable applications.
+## Proyectos destacados
+- [workia-front](https://github.com/ByDiegreeN0/workia-front) y [workia-backend](https://github.com/ByDiegreeN0/workia-backend)
+- [React-LaravelRestFulAPI](https://github.com/ByDiegreeN0/React-LaravelRestFulAPI)
+- [ReactNativeApp](https://github.com/ByDiegreeN0/ReactNativeApp)
+- [CarlitosAssistant](https://github.com/ByDiegreeN0/CarlitosAssistant)
 
-💻 Mastered Technologies:
-
-HTML5, CSS3 for attractive and responsive interfaces.
-JavaScript for client-side interactivity and dynamism.
-PHP and Laravel for efficient and secure back-end development.
-MySQL for database management and optimization.
-
-🛠️ Tools and Practices:
-
-Solid experience with Git and GitHub for version control and efficient collaboration.
-Application of agile methodologies for rapid and adaptive development.
-
-🤝 Collaboration and Development:
-
-I am passionate about teamwork and collaboration, always seeking to learn and share knowledge with industry colleagues.
-
-📈 Objective:
-
-To contribute to the success of exciting and challenging technological projects, applying my technical skills.
+## Contacto
+- LinkedIn: https://www.linkedin.com/in/diego-garcia-5ab208297
+- Inglés: B2
