@@ -16,8 +16,7 @@ Full Stack Developer based in Medellín, Colombia, with about 3 years of experie
 Also: REST APIs, NetSuite integrations, process automation.
 
 ## Featured projects
-- [workia-front](https://github.com/ByDiegreeN0/workia-front) and [workia-backend](https://github.com/ByDiegreeN0/workia-backend)
-- [workia-ia](https://github.com/ByDiegreeN0/workia-ia)
+- [workia-front](https://github.com/ByDiegreeN0/workia-front), [workia-backend](https://github.com/ByDiegreeN0/workia-backend) and [workia-ia](https://github.com/ByDiegreeN0/workia-ia)
 - [React-LaravelRestFulAPI](https://github.com/ByDiegreeN0/React-LaravelRestFulAPI)
 - [ReactNativeApp](https://github.com/ByDiegreeN0/ReactNativeApp)
 - [CarlitosAssistant](https://github.com/ByDiegreeN0/CarlitosAssistant)
