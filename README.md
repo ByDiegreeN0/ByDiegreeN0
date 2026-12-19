@@ -17,6 +17,7 @@ Also: REST APIs, NetSuite integrations, process automation.
 
 ## Featured projects
 - [workia-front](https://github.com/ByDiegreeN0/workia-front) and [workia-backend](https://github.com/ByDiegreeN0/workia-backend)
+- [workia-ia](https://github.com/ByDiegreeN0/workia-ia)
 - [React-LaravelRestFulAPI](https://github.com/ByDiegreeN0/React-LaravelRestFulAPI)
 - [ReactNativeApp](https://github.com/ByDiegreeN0/ReactNativeApp)
 - [CarlitosAssistant](https://github.com/ByDiegreeN0/CarlitosAssistant)
